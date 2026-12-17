@@ -23,3 +23,6 @@ The Resume section links to `AYMAN_A_CV.pdf`. Keep the PDF in the repository roo
 
 ## AI assistance
 AI tools were used to assist with drafting and implementation. The portfolio owner should review the content, verify links and understand the submitted work.
+
+## Profile image
+Keep `profile.jpg` in the repository root. The homepage hero section displays this portrait.
