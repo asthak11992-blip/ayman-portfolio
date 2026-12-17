@@ -47,6 +47,15 @@ section{padding:100px 0;border-bottom:1px solid rgba(255,255,255,.055)}.section-
 @media(max-width:850px){.navlinks{gap:12px}.navlinks a{font-size:.76rem}.hero-grid{grid-template-columns:1fr;gap:0;padding-top:65px}.hero-copy{text-align:center}.hero-copy .kicker,.social,.actions,.stats{justify-content:center}.intro{margin:auto}.portrait-stage{grid-row:1;min-height:440px}.portrait{height:450px;width:min(82%,420px)}.portrait-halo{width:min(80%,400px)}.about-grid{grid-template-columns:1fr;gap:20px}.skillgrid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){header{height:auto}nav{padding:13px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;padding:5px 0 10px;white-space:nowrap}.navlinks a{font-size:.78rem}.hero{min-height:0}.hero-grid{padding:38px 0 65px}.portrait-stage{min-height:350px}.portrait{height:370px;width:min(84%,330px)}.portrait-halo{width:min(82%,320px);top:4%}h1{font-size:3.35rem;letter-spacing:-2px}.role{font-size:1rem}.intro{font-size:.94rem}.stats{gap:0}.stat{padding:0 12px}.stat strong{font-size:1.2rem}.stat span{font-size:.68rem}section{padding:72px 0}.grid{grid-template-columns:1fr}.skillgrid{grid-template-columns:repeat(2,1fr)}.contact-panel{padding:25px}.about-note{font-size:.98rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Reduced desktop hero top gap while preserving the approved design */
+@media (min-width:851px){
+ .hero{min-height:560px}
+ .hero-grid{padding:20px 0 23px}
+ .portrait-stage{min-height:500px}
+ .portrait{height:520px}
+}
+
 </style>
 
 <style>
@@ -92,7 +101,12 @@ footer{border-top:1px solid rgba(215,173,98,.18)}
   transform:rotate(-2deg);box-shadow:0 -9px 24px rgba(218,165,67,.08);
   pointer-events:none;z-index:-1;
 }
-.hero:after{display:none; /* profile.png already contains the gold halo */}
+.hero:after{
+  width:520px;height:520px;right:7%;top:5%;
+  border:2px solid rgba(224,174,79,.58);
+  box-shadow:0 0 42px rgba(224,174,79,.18),0 0 0 26px rgba(224,174,79,.025),0 0 0 60px rgba(224,174,79,.018);
+  background:radial-gradient(circle,rgba(224,174,79,.12),transparent 67%);
+}
 .portrait-stage{min-height:555px;align-items:flex-end}
 .portrait-halo{width:min(100%,520px);top:3%;border-color:transparent;box-shadow:none}
 .portrait-halo:before{display:none}
@@ -115,12 +129,23 @@ footer{border-top:1px solid rgba(215,173,98,.18)}
  .hero-grid{padding:55px 0 75px}
  .portrait-stage{min-height:430px}
  .portrait{height:465px;width:min(100%,470px)}
+ .hero:after{width:400px;height:400px;right:50%;transform:translateX(50%);top:2%}
 }
 @media(max-width:600px){
  .hero-grid{padding:30px 0 60px}
  .portrait-stage{min-height:350px}
  .portrait{height:380px;width:min(100%,370px)}
+ .hero:after{width:300px;height:300px}
  .hero .stats{margin-top:27px}
+}
+
+
+/* Reduced desktop hero top gap while preserving the approved design */
+@media (min-width:851px){
+ .hero{min-height:560px}
+ .hero-grid{padding:20px 0 23px}
+ .portrait-stage{min-height:500px}
+ .portrait{height:520px}
 }
 
 </style>
