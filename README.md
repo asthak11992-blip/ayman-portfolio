@@ -1,14 +1,10 @@
-# AYMAN A. — Professional Portfolio
-
-A responsive single-page portfolio with a premium dark charcoal and gold visual identity.
+# AYMAN A. — Professional Portfolio (V3)
+A responsive, premium dark portfolio website with gold accents, refined cards, subtle scroll-reveal animations, and CV access.
 
 ## Files
-- `index.html` — website
-- `profile.jpg` — professionally retouched profile portrait used in the hero section
-- `AYMAN_A_CV.pdf` — CV linked from the homepage
+- `index.html` — complete website
+- `profile.jpg` — profile portrait
+- `AYMAN_A_CV.pdf` — CV opened from the Resume section
 
-## Deployment
-Upload all three files to the root of the `ayman-portfolio` GitHub repository and commit the changes. GitHub Pages publishes the site from the main branch.
-
-## Note
-The portfolio describes academic and personal projects. Some project work was developed with AI assistance and reviewed as learning work.
+## Deploy
+Upload these files to the root of the `ayman-portfolio` GitHub repository and commit the changes. Keep all filenames exactly as shown.
