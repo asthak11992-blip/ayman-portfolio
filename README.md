@@ -1,7 +1,13 @@
 # AYMAN A. — Professional Portfolio
-A responsive, single-page portfolio inspired by the supplied black-and-gold reference design.
 
-## Upload to GitHub Pages
-Upload `index.html`, `profile.jpg`, `AYMAN_A_CV.pdf`, and `README.md` to the root of the `ayman-portfolio` repository. Keep the filenames unchanged, then commit the changes.
+Premium black-and-gold responsive portfolio website.
 
-The website uses the supplied portrait and CV locally. It uses Google Fonts when an internet connection is available; system fallbacks are included.
+## Files
+- `index.html` — complete website
+- `profile.png` — transparent-background professional portrait used in the hero section
+- `AYMAN_A_CV.pdf` — downloadable CV
+
+## Deploy with GitHub Pages
+Upload all three files to the root of the `ayman-portfolio` repository and commit the changes. Keep the filenames unchanged. GitHub Pages will publish the update automatically.
+
+The website includes responsive navigation, animated section reveals, project links, CV view/download buttons, and contact links.

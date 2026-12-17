@@ -1,197 +1,169 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="AYMAN A. — ICT Undergraduate and Aspiring Full-Stack Developer.">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AYMAN A. — ICT undergraduate and aspiring full-stack developer at the University of Vavuniya.">
 <title>AYMAN A. | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#080a0d;--panel:#101318;--gold:#e9b84f;--gold2:#ffd77e;--white:#f5f5f3;--muted:#a9abb1;--line:rgba(233,184,79,.2);--max:1320px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:82px}
-body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--white);overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-.wrap{width:min(var(--max),calc(100% - 9vw));margin:auto}
-header{height:78px;position:fixed;inset:0 0 auto;z-index:20;background:rgba(7,9,12,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:14px;font-family:Outfit,sans-serif}
-.brand-symbol{font-size:38px;font-weight:800;color:var(--gold);line-height:1}
-.brand-name{font-size:19px;font-weight:700;letter-spacing:.04em}
-.brand-name small{display:block;font:500 10px 'DM Sans';letter-spacing:.24em;color:#aeb0b5;margin-top:2px}
-nav{display:flex;gap:clamp(18px,3vw,48px);align-items:center}
-nav a{font-size:15px;color:#e4e4e4;position:relative;padding:28px 0}
-nav a:hover,nav a.active{color:var(--gold)}
-nav a.active:after{content:"";height:3px;width:30px;background:var(--gold);position:absolute;bottom:15px;left:50%;transform:translateX(-50%);border-radius:4px}
-.menu{display:none;background:none;border:1px solid #444;color:white;padding:8px 11px;border-radius:8px}
-.hero{min-height:740px;padding:125px 0 40px;position:relative;display:flex;align-items:center;isolation:isolate;background:radial-gradient(ellipse at 73% 46%,rgba(183,119,32,.20),transparent 35%),radial-gradient(ellipse at 10% 85%,rgba(181,126,38,.09),transparent 32%),linear-gradient(110deg,#080a0d 0%,#0b0d10 58%,#100f0d 100%);overflow:hidden}
-.hero:before{content:"";position:absolute;inset:auto -5% -125px;height:220px;border-top:1px solid rgba(233,184,79,.5);border-radius:50%;transform:rotate(-5deg);box-shadow:0 -14px 0 -13px rgba(233,184,79,.28),0 -29px 0 -28px rgba(233,184,79,.18);z-index:-1}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px}
-.eyebrow{display:flex;align-items:center;gap:14px;text-transform:uppercase;letter-spacing:.13em;font-size:15px;color:#e8e8e8;margin-bottom:18px}
-.eyebrow:before{content:"";width:11px;height:11px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px var(--gold)}
-h1{font:800 clamp(54px,7vw,88px)/.98 Outfit,sans-serif;letter-spacing:-.045em;margin-bottom:14px}
-h1 span{color:var(--gold)}
-.role{font:600 clamp(18px,2vw,25px) Outfit,sans-serif;margin-bottom:18px}
-.role b{color:var(--gold);font-weight:500;padding:0 8px}
-.intro{font-size:17px;line-height:1.72;color:#b9bbc1;max-width:620px}
-.actions{display:flex;gap:16px;margin:26px 0 24px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:11px;padding:14px 25px;border-radius:10px;font-weight:700;border:1px solid var(--gold);transition:.25s}
-.btn.primary{background:linear-gradient(135deg,#f4c96c,#d99e35);color:#17130b;box-shadow:0 9px 28px rgba(219,164,63,.15)}
-.btn.outline{background:rgba(0,0,0,.2);color:#fff}
-.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(233,184,79,.22)}
-.socials{display:flex;gap:12px;margin-bottom:35px}
-.socials a{width:47px;height:47px;display:grid;place-items:center;border:1px solid #41444a;border-radius:12px;color:#eee;font-size:19px;transition:.25s}
-.socials a:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-4px)}
-.stats{display:flex;gap:0;align-items:center;max-width:700px}
-.stat{display:flex;align-items:center;gap:13px;padding:0 26px;border-right:1px solid rgba(255,255,255,.2)}
-.stat:first-child{padding-left:0}.stat:last-child{border:0}
-.stat-icon{font-size:29px;color:var(--gold)}
-.stat strong{display:block;font:700 28px Outfit;color:var(--gold)}
-.stat small{color:#b7b8bc;font-size:13px}
-.portrait-area{position:relative;min-height:560px;display:flex;align-items:flex-end;justify-content:center}
-.halo{position:absolute;width:min(82%,500px);aspect-ratio:1;border:2px solid rgba(233,184,79,.8);border-radius:50%;top:8%;left:50%;transform:translateX(-50%);box-shadow:0 0 28px rgba(233,184,79,.22),inset 0 0 35px rgba(233,184,79,.08)}
-.halo:before{content:"";position:absolute;inset:18px;border:1px solid rgba(233,184,79,.22);border-radius:50%}
-.portrait{position:relative;z-index:1;width:min(100%,560px);height:590px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 18px 38px rgba(0,0,0,.65));mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%)}
-.scroll{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);font-size:12px;color:#c5c5c5;text-align:center;letter-spacing:.05em}
-.scroll span{display:block;font-size:23px;color:var(--gold);margin-top:3px}
-section{padding:100px 0;position:relative}
-.section-kicker{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:13px;display:flex;align-items:center;gap:13px;margin-bottom:12px}
-.section-kicker:before{content:"";width:36px;height:2px;background:var(--gold)}
-.section-title{font:700 clamp(34px,4vw,48px) Outfit;margin-bottom:28px}
-.section-title span{color:var(--gold)}
-.about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:8%;align-items:center}
-.about-copy{border-left:2px solid var(--gold);padding-left:38px;color:#bfc0c5;font-size:17px;line-height:1.8}
-.panel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.panel{background:linear-gradient(145deg,#14171d,#0e1014);border:1px solid rgba(255,255,255,.08);border-radius:17px;padding:27px;transition:.3s}
-.panel:hover{transform:translateY(-7px);border-color:rgba(233,184,79,.48);box-shadow:0 18px 45px rgba(0,0,0,.3)}
-.panel .icon{font-size:28px;color:var(--gold);margin-bottom:16px}
-.panel h3{font:600 21px Outfit;margin-bottom:10px}
-.panel p,.panel li{color:#adb0b7;line-height:1.7;font-size:14px}
-.panel ul{padding-left:18px}
-.skills{display:flex;flex-wrap:wrap;gap:12px}
-.skill{border:1px solid rgba(233,184,79,.25);background:rgba(233,184,79,.055);padding:12px 17px;border-radius:30px;color:#e9e5dc}
-.project-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px}
-.project-links a{color:var(--gold2);font-size:13px;font-weight:700}
-.project-links a:hover{text-decoration:underline}
-.resume-box{background:linear-gradient(110deg,rgba(233,184,79,.13),rgba(233,184,79,.025));border:1px solid var(--line);border-radius:22px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:25px}
-.resume-box p{color:#b9bbc1;margin-top:8px}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.contact-item{padding:20px;border:1px solid rgba(255,255,255,.09);border-radius:14px;background:#101318;color:#d8d8d8}
-.contact-item span{color:var(--gold);display:block;font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px}
-footer{padding:28px 0;border-top:1px solid rgba(255,255,255,.08);color:#8e929a;font-size:13px;text-align:center}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.show{opacity:1;transform:none}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr  .85fr}.portrait-area{min-height:460px}.portrait{height:480px}.stats{flex-wrap:wrap;row-gap:18px}.stat{padding:0 14px}.panel-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){header{height:68px}.wrap{width:calc(100% - 36px)}.menu{display:block}nav{display:none;position:absolute;top:68px;left:0;right:0;background:#0b0d11;padding:12px 22px 22px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{padding:13px 0}nav a.active:after{left:0;transform:none;bottom:6px}.hero{padding:105px 0 70px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:8px}.hero-copy{position:relative;z-index:3}.portrait-area{min-height:390px;margin-top:-10px}.portrait{height:430px;width:100%}.halo{width:330px;top:5%}.scroll{display:none}h1{font-size:58px}.intro{font-size:15px}.stats{justify-content:space-between}.stat{padding:0 10px;gap:8px}.stat-icon{font-size:21px}.stat strong{font-size:23px}.stat small{font-size:11px}section{padding:72px 0}.about-grid{grid-template-columns:1fr;gap:15px}.about-copy{padding-left:20px;font-size:15px}.panel-grid{grid-template-columns:1fr}.resume-box{padding:25px;display:block}.resume-box .actions{margin-bottom:0}.contact-grid{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+:root{--bg:#08090c;--surface:#111319;--surface2:#171a21;--gold:#e8b44c;--gold2:#ffd985;--white:#f7f7f5;--muted:#a6a8b0;--line:rgba(255,255,255,.09);--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--white);font-family:"DM Sans",Arial,sans-serif;line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 80% 12%,rgba(181,126,36,.12),transparent 32%),radial-gradient(ellipse at 4% 70%,rgba(44,63,101,.12),transparent 30%)}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),90%);margin:auto}
+header{height:78px;position:sticky;top:0;z-index:50;background:rgba(8,9,12,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk";font-weight:700;letter-spacing:.5px;white-space:nowrap}
+.brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1px solid var(--gold);transform:rotate(45deg);color:var(--gold);font-size:1.15rem}
+.brand-mark span{transform:rotate(-45deg)}.brand small{display:block;color:var(--muted);font:500 .62rem "DM Sans";letter-spacing:2.5px}
+.navlinks{display:flex;align-items:center;gap:clamp(13px,2.1vw,27px)}.navlinks a{font-size:.84rem;color:#d4d4d7;transition:.25s;position:relative}
+.navlinks a:after{content:"";position:absolute;left:0;bottom:-9px;width:0;height:2px;background:var(--gold);transition:.25s}.navlinks a:hover{color:var(--gold2)}.navlinks a:hover:after{width:100%}
+.hero{min-height:720px;display:flex;align-items:center;position:relative;isolation:isolate;border-bottom:1px solid var(--line);overflow:hidden}
+.hero:after{content:"";position:absolute;width:680px;height:680px;border-radius:50%;right:4%;top:5%;background:radial-gradient(circle,rgba(217,158,58,.16),rgba(217,158,58,.035) 48%,transparent 70%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:72px 0 88px}
+.kicker{display:flex;align-items:center;gap:12px;color:#e8e8e8;text-transform:uppercase;letter-spacing:3px;font-size:.76rem;font-weight:600}.kicker:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px var(--gold)}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif}h1{font-size:clamp(3.3rem,7.1vw,6.1rem);line-height:.99;letter-spacing:-3px;margin:23px 0 17px;font-weight:700}h1 span,.gold{color:var(--gold)}
+.role{font-size:clamp(1.02rem,2vw,1.32rem);font-weight:600;margin-bottom:17px}.intro{color:var(--muted);max-width:600px;font-size:1.02rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:9px;font-weight:700;font-size:.88rem;border:1px solid var(--gold);transition:transform .25s,box-shadow .25s,background .25s}
+.btn.primary{background:linear-gradient(135deg,#f5c96d,#d99b2f);color:#15110a;box-shadow:0 8px 26px rgba(219,163,64,.17)}.btn.outline{color:var(--white);border-color:rgba(232,180,76,.65);background:rgba(255,255,255,.025)}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(219,163,64,.2)}
+.social{display:flex;gap:11px;margin-top:25px}.social a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px;color:#ddd;font-size:.82rem;font-weight:700;transition:.25s}.social a:hover{color:var(--gold);border-color:var(--gold);transform:translateY(-3px)}
+.portrait-stage{min-height:525px;display:flex;justify-content:center;align-items:flex-end;position:relative}
+.portrait-halo{position:absolute;width:min(95%,490px);aspect-ratio:1;border:2px solid rgba(232,180,76,.8);border-radius:50%;top:6%;left:50%;transform:translateX(-50%);box-shadow:0 0 35px rgba(232,180,76,.17),inset 0 0 40px rgba(232,180,76,.08)}
+.portrait-halo:before{content:"";position:absolute;inset:17px;border:1px solid rgba(232,180,76,.18);border-radius:50%}
+.portrait{position:relative;z-index:2;width:min(100%,490px);height:540px;object-fit:cover;object-position:center top;mask-image:linear-gradient(#000 82%,transparent 100%);filter:drop-shadow(0 15px 38px rgba(0,0,0,.45));animation:float 6s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.stats{display:flex;gap:0;margin-top:36px;max-width:650px}.stat{padding:0 25px;border-right:1px solid rgba(255,255,255,.2)}.stat:first-child{padding-left:0}.stat:last-child{border:0}.stat strong{display:block;color:var(--gold);font:700 1.55rem "Space Grotesk"}.stat span{color:#c5c5c9;font-size:.79rem}
+section{padding:100px 0;border-bottom:1px solid rgba(255,255,255,.055)}.section-head{margin-bottom:35px}.section-label{color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:3px;text-transform:uppercase}.section-head h2{font-size:clamp(2.1rem,4vw,3.35rem);letter-spacing:-1.4px;margin-top:8px}.lead{color:var(--muted);max-width:850px;font-size:1.02rem}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}.about-note{border-left:2px solid var(--gold);padding:8px 0 8px 27px;color:#c4c4c9;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:19px;margin-top:30px}.card{background:linear-gradient(145deg,rgba(26,29,37,.96),rgba(15,17,22,.96));border:1px solid var(--line);border-radius:16px;padding:27px;transition:transform .3s,border-color .3s,box-shadow .3s}.card:hover{transform:translateY(-7px);border-color:rgba(232,180,76,.55);box-shadow:0 20px 45px rgba(0,0,0,.22)}.card h3{font-size:1.16rem;color:var(--gold2);margin-bottom:10px}.card p,.card li{color:var(--muted);font-size:.94rem}.card ul{padding-left:18px;margin-top:10px}
+.timeline{border-left:1px solid var(--gold);padding-left:25px;margin-top:25px}.timeline .card{position:relative}.timeline .card:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-31px;top:30px;box-shadow:0 0 15px rgba(232,180,76,.5)}
+.skillgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:20px}.skill{background:var(--surface);border:1px solid var(--line);padding:15px 12px;border-radius:10px;text-align:center;color:#e0e0e3;font-size:.9rem;transition:.25s}.skill:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-4px)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:17px 0}.tag{font-size:.72rem;color:var(--gold2);background:rgba(232,180,76,.07);border:1px solid rgba(232,180,76,.22);border-radius:30px;padding:5px 11px}.card-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}.card-links a{color:var(--gold2);font-size:.86rem;font-weight:700;border-bottom:1px solid rgba(232,180,76,.45)}
+.contact-panel{background:linear-gradient(120deg,rgba(232,180,76,.12),rgba(20,22,28,.92) 48%);border:1px solid rgba(232,180,76,.2);padding:38px;border-radius:18px}.contact-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:24px}.contact-links a{color:var(--gold2);font-weight:600;border-bottom:1px solid rgba(232,180,76,.35);padding-bottom:4px}
+.small{font-size:.82rem;color:#858792;margin-top:15px}footer{padding:28px 0;text-align:center;color:#858792;font-size:.82rem}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.navlinks{gap:12px}.navlinks a{font-size:.76rem}.hero-grid{grid-template-columns:1fr;gap:0;padding-top:65px}.hero-copy{text-align:center}.hero-copy .kicker,.social,.actions,.stats{justify-content:center}.intro{margin:auto}.portrait-stage{grid-row:1;min-height:440px}.portrait{height:450px;width:min(82%,420px)}.portrait-halo{width:min(80%,400px)}.about-grid{grid-template-columns:1fr;gap:20px}.skillgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){header{height:auto}nav{padding:13px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;padding:5px 0 10px;white-space:nowrap}.navlinks a{font-size:.78rem}.hero{min-height:0}.hero-grid{padding:38px 0 65px}.portrait-stage{min-height:350px}.portrait{height:370px;width:min(84%,330px)}.portrait-halo{width:min(82%,320px);top:4%}h1{font-size:3.35rem;letter-spacing:-2px}.role{font-size:1rem}.intro{font-size:.94rem}.stats{gap:0}.stat{padding:0 12px}.stat strong{font-size:1.2rem}.stat span{font-size:.68rem}section{padding:72px 0}.grid{grid-template-columns:1fr}.skillgrid{grid-template-columns:repeat(2,1fr)}.contact-panel{padding:25px}.about-note{font-size:.98rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
+
+<style>
+/* V3 premium refinement */
+:root{--gold:#d7ad62;--gold2:#f5d99a;--bg:#07080b;--surface:#101218;--surface2:#171a22}
+::selection{background:rgba(215,173,98,.35);color:#fff}
+body{background-image:radial-gradient(circle at 78% 16%,rgba(215,173,98,.13),transparent 26%),radial-gradient(circle at 12% 62%,rgba(76,101,148,.10),transparent 28%),linear-gradient(145deg,#07080b 0%,#0b0d12 55%,#08090c 100%)}
+header{border-bottom-color:rgba(215,173,98,.18)}
+.brand-mark{border-radius:10px;box-shadow:0 0 24px rgba(215,173,98,.13)}
+a,.btn,button{transition:all .28s ease}
+.btn{border-radius:999px;letter-spacing:.02em}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(215,173,98,.18)}
+section{position:relative}
+section:not(:first-of-type):before{content:"";position:absolute;top:0;left:5%;right:5%;height:1px;background:linear-gradient(90deg,transparent,rgba(215,173,98,.22),transparent)}
+h1,h2,h3{letter-spacing:-.035em}
+h1{line-height:1.04}
+h2{position:relative}
+h2:after{content:"";display:block;width:54px;height:2px;margin-top:14px;background:linear-gradient(90deg,var(--gold),transparent)}
+.card,.project-card,.skill-card,.timeline-item{border:1px solid rgba(255,255,255,.09);background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border-radius:18px;box-shadow:0 16px 50px rgba(0,0,0,.18);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.card:hover,.project-card:hover,.skill-card:hover,.timeline-item:hover{transform:translateY(-6px);border-color:rgba(215,173,98,.42);box-shadow:0 22px 55px rgba(0,0,0,.3)}
+img{max-width:100%}
+.hero img,.profile-photo,.portrait{border:1px solid rgba(215,173,98,.55);box-shadow:0 0 0 8px rgba(215,173,98,.045),0 24px 70px rgba(0,0,0,.5)}
+.hero{isolation:isolate}
+.hero:after{content:"";position:absolute;width:420px;height:420px;right:4%;top:8%;border:1px solid rgba(215,173,98,.12);border-radius:50%;box-shadow:0 0 0 35px rgba(215,173,98,.025),0 0 0 70px rgba(215,173,98,.018);z-index:-1;pointer-events:none}
+.tag,.pill,.chip{border:1px solid rgba(215,173,98,.25);background:rgba(215,173,98,.07);border-radius:999px}
+footer{border-top:1px solid rgba(215,173,98,.18)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:700px){.hero:after{width:240px;height:240px;right:-8%;top:12%}}
+
+/* Final hero art direction: cinematic gold glow, transparent portrait and flowing accents */
+.hero{
+  min-height:675px;
+  background:
+    radial-gradient(ellipse at 76% 42%, rgba(211,157,63,.19), transparent 28%),
+    radial-gradient(ellipse at 98% 55%, rgba(180,123,39,.13), transparent 24%),
+    linear-gradient(105deg,rgba(5,6,9,.98) 0%,rgba(8,9,13,.94) 53%,rgba(9,10,13,.88) 100%);
+}
+.hero:before{
+  content:"";position:absolute;left:-8%;right:-8%;bottom:-115px;height:210px;
+  border-top:1px solid rgba(226,174,79,.62);border-radius:50%;
+  transform:rotate(-2deg);box-shadow:0 -9px 24px rgba(218,165,67,.08);
+  pointer-events:none;z-index:-1;
+}
+.hero:after{
+  width:520px;height:520px;right:7%;top:5%;
+  border:2px solid rgba(224,174,79,.58);
+  box-shadow:0 0 42px rgba(224,174,79,.18),0 0 0 26px rgba(224,174,79,.025),0 0 0 60px rgba(224,174,79,.018);
+  background:radial-gradient(circle,rgba(224,174,79,.12),transparent 67%);
+}
+.portrait-stage{min-height:555px;align-items:flex-end}
+.portrait-halo{width:min(100%,520px);top:3%;border-color:transparent;box-shadow:none}
+.portrait-halo:before{display:none}
+.portrait{
+  width:min(112%,560px);height:590px;object-fit:contain;object-position:center bottom;
+  border:0!important;box-shadow:none!important;filter:drop-shadow(0 18px 35px rgba(0,0,0,.42));
+  mask-image:linear-gradient(#000 88%,rgba(0,0,0,.88) 96%,transparent 100%);
+  animation:portraitFloat 7s ease-in-out infinite;
+}
+@keyframes portraitFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hero .wrap{position:relative;z-index:1}
+.hero-copy{padding-bottom:8px}
+.hero .stats{margin-top:34px}
+.hero .stat strong{font-size:1.7rem}
+.hero .social a{font-size:1rem}
+@media(max-width:850px){
+ .hero{min-height:auto}
+ .hero-grid{padding:55px 0 75px}
+ .portrait-stage{min-height:430px}
+ .portrait{height:465px;width:min(90%,440px)}
+ .hero:after{width:400px;height:400px;right:50%;transform:translateX(50%);top:2%}
+}
+@media(max-width:600px){
+ .hero-grid{padding:30px 0 60px}
+ .portrait-stage{min-height:350px}
+ .portrait{height:380px;width:min(92%,350px)}
+ .hero:after{width:300px;height:300px}
+ .hero .stats{margin-top:27px}
+}
+
+</style>
+
 </head>
 <body>
-<header>
- <div class="wrap nav">
-  <a class="brand" href="#home"><span class="brand-symbol">A</span><span class="brand-name">AYMAN A.<small>PORTFOLIO</small></span></a>
-  <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
-  <nav id="nav">
-   <a class="active" href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
-  </nav>
- </div>
-</header>
+<header><nav class="wrap">
+<a class="brand" href="#home"><span class="brand-mark"><span>A</span></span><span>AYMAN A.<small>PORTFOLIO</small></span></a>
+<div class="navlinks"><a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+</nav></header>
 <main>
-<section class="hero" id="home">
- <div class="wrap hero-grid">
-  <div class="hero-copy">
-   <div class="eyebrow">Hello, I'm</div>
-   <h1>AYMAN <span>A.</span></h1>
-   <div class="role">IT Undergraduate <b>|</b> Aspiring Full-Stack Developer</div>
-   <p class="intro">A passionate ICT undergraduate from the University of Vavuniya, interested in building innovative, user-friendly digital solutions through technology and continuous learning.</p>
-   <div class="actions"><a class="btn primary" href="AYMAN_A_CV.pdf" download>⇩ &nbsp; Download CV</a><a class="btn outline" href="AYMAN_A_CV.pdf" target="_blank" rel="noopener">◉ &nbsp; View CV</a></div>
-   <div class="socials">
-    <a href="https://www.linkedin.com/in/asthak-ahamed-01587a40a/" target="_blank" aria-label="LinkedIn">in</a>
-    <a href="https://github.com/asthak11992-blip" target="_blank" aria-label="GitHub">⌘</a>
-    <a href="https://www.instagram.com/asthak_ayman/" target="_blank" aria-label="Instagram">◎</a>
-    <a href="mailto:asthak11992@gmail.com" aria-label="Email">✉</a>
-   </div>
-   <div class="stats">
-    <div class="stat"><span class="stat-icon">‹›</span><div><strong>3+</strong><small>Projects</small></div></div>
-    <div class="stat"><span class="stat-icon">♧</span><div><strong>2.2</strong><small>Semester (2nd Year)</small></div></div>
-    <div class="stat"><span class="stat-icon">▱</span><div><strong>8+</strong><small>Technical Skills</small></div></div>
-   </div>
-  </div>
-  <div class="portrait-area"><div class="halo"></div><img class="portrait" src="profile.jpg" alt="AYMAN A. professional portrait"></div>
- </div>
- <a class="scroll" href="#about">SCROLL DOWN <span>⌄</span></a>
-</section>
-
-<section id="about">
- <div class="wrap about-grid reveal">
-  <div><div class="section-kicker">About me</div><h2 class="section-title">Get to Know <span>Me</span></h2></div>
-  <p class="about-copy">I'm Ayman A., an ICT undergraduate at the University of Vavuniya. I'm passionate about software development, problem solving, and creating practical digital solutions. I enjoy learning new technologies and turning ideas into real-world projects.</p>
- </div>
-</section>
-
-<section id="education">
- <div class="wrap reveal">
-  <div class="section-kicker">My journey</div><h2 class="section-title">Education & <span>Background</span></h2>
-  <div class="panel-grid">
-   <article class="panel"><div class="icon">⌂</div><h3>University of Vavuniya</h3><p>Bachelor of Information and Communication Technology (Honours)</p><p>Second Year · Semester 2 (2.2)<br>Vavuniya, Sri Lanka</p></article>
-   <article class="panel"><div class="icon">◎</div><h3>Career Direction</h3><p>Building a strong foundation in front-end and back-end development, software engineering, databases, and user-focused digital experiences.</p></article>
-   <article class="panel"><div class="icon">✦</div><h3>Interests</h3><p>Web development, programming, UI/UX design, technology innovation, photography, videography, and travelling.</p></article>
-  </div>
- </div>
-</section>
-
-<section id="skills">
- <div class="wrap reveal">
-  <div class="section-kicker">What I work with</div><h2 class="section-title">Technical <span>Skills</span></h2>
-  <div class="skills">
-   <span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">Java</span><span class="skill">C Programming</span><span class="skill">MySQL</span><span class="skill">Database Fundamentals</span><span class="skill">Figma</span><span class="skill">Microsoft Word</span><span class="skill">Microsoft Excel</span><span class="skill">PowerPoint</span>
-  </div>
-  <h3 style="font:600 22px Outfit;margin:38px 0 16px">Professional strengths</h3>
-  <div class="skills"><span class="skill">Problem Solving</span><span class="skill">Teamwork</span><span class="skill">Communication</span><span class="skill">Time Management</span><span class="skill">Adaptability</span><span class="skill">Quick Learning</span><span class="skill">Creativity</span></div>
- </div>
-</section>
-
-<section id="projects">
- <div class="wrap reveal">
-  <div class="section-kicker">Selected work</div><h2 class="section-title">Featured <span>Projects</span></h2>
-  <div class="panel-grid">
-   <article class="panel"><div class="icon">▣</div><h3>My Student Portal</h3><p>A personal academic management application concept for organising subjects and tracking theory/practical attendance, absence hours, and summaries.</p><div class="project-links"><a href="https://melodious-chimera-a66364.netlify.app/" target="_blank">Live Demo ↗</a></div></article>
-   <article class="panel"><div class="icon">✓</div><h3>TaskFlow – Personal Task Manager</h3><p>A task management application with task creation, editing, completion, search, category and priority filters, and browser local storage.</p><div class="project-links"><a href="https://resplendent-sawine-e94736.netlify.app/" target="_blank">Live Demo ↗</a><a href="https://github.com/asthak11992-blip/personal-task-manager" target="_blank">GitHub ↗</a></div></article>
-   <article class="panel"><div class="icon">◫</div><h3>Ledgerly – Personal Expense Tracker</h3><p>A personal finance application for recording income and expenses, viewing balance summaries, and analysing spending.</p><div class="project-links"><a href="https://asthak11992-blip.github.io/personal-expense-tracker/" target="_blank">Live Demo ↗</a><a href="https://github.com/asthak11992-blip/personal-expense-tracker" target="_blank">GitHub ↗</a></div></article>
-  </div>
- </div>
-</section>
-
-<section id="resume">
- <div class="wrap reveal">
-  <div class="resume-box"><div><div class="section-kicker">My resume</div><h2 class="section-title" style="margin-bottom:0">Explore My <span>CV</span></h2><p>View or download my latest curriculum vitae in PDF format.</p></div><div class="actions"><a class="btn primary" href="AYMAN_A_CV.pdf" download>⇩ Download CV</a><a class="btn outline" href="AYMAN_A_CV.pdf" target="_blank" rel="noopener">◉ View CV</a></div></div>
- </div>
-</section>
-
-<section id="contact">
- <div class="wrap reveal">
-  <div class="section-kicker">Let's connect</div><h2 class="section-title">Get in <span>Touch</span></h2>
-  <div class="contact-grid">
-   <a class="contact-item" href="mailto:asthak11992@gmail.com"><span>Email</span>asthak11992@gmail.com</a>
-   <a class="contact-item" href="https://wa.me/94755296286" target="_blank"><span>WhatsApp</span>+94 75 529 6286</a>
-   <a class="contact-item" href="https://www.linkedin.com/in/asthak-ahamed-01587a40a/" target="_blank"><span>LinkedIn</span>AYMAN A.</a>
-   <a class="contact-item" href="https://github.com/asthak11992-blip" target="_blank"><span>GitHub</span>asthak11992-blip</a>
-  </div>
- </div>
-</section>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div class="hero-copy">
+<div class="kicker">Hello, I'm</div><h1>AYMAN <span>A.</span></h1>
+<div class="role">IT Undergraduate&nbsp; <span class="gold">|</span>&nbsp; Aspiring Full-Stack Developer</div>
+<p class="intro">A passionate ICT undergraduate from the University of Vavuniya, interested in building innovative, user-friendly digital solutions through technology and continuous learning.</p>
+<div class="actions"><a class="btn primary" href="AYMAN_A_CV.pdf" download>↓ Download CV</a><a class="btn outline" href="AYMAN_A_CV.pdf" target="_blank" rel="noopener">View CV ↗</a></div>
+<div class="social"><a href="https://www.linkedin.com/in/asthak-ahamed-01587a40a/" target="_blank" aria-label="LinkedIn">in</a><a href="https://github.com/asthak11992-blip" target="_blank" aria-label="GitHub">GH</a><a href="https://www.instagram.com/asthak_ayman/" target="_blank" aria-label="Instagram">IG</a><a href="mailto:asthak11992@gmail.com" aria-label="Email">@</a></div>
+<div class="stats"><div class="stat"><strong>03+</strong><span>Personal Projects</span></div><div class="stat"><strong>2.2</strong><span>Current Semester</span></div><div class="stat"><strong>10+</strong><span>Technical Tools & Skills</span></div></div>
+</div>
+<div class="portrait-stage"><div class="portrait-halo"></div><img class="portrait" src="profile.png" alt="Professional portrait of AYMAN A."></div>
+</div></section>
+<section id="about" class="reveal"><div class="wrap about-grid"><div class="section-head"><div class="section-label">01 / About Me</div><h2>Get to Know <span class="gold">Me.</span></h2></div><div class="about-note">I'm Ayman A., an ICT undergraduate at the University of Vavuniya. I'm passionate about software development, problem solving, and creating practical digital solutions. I enjoy learning new technologies and turning ideas into real-world projects.</div></div></section>
+<section id="education" class="reveal"><div class="wrap"><div class="section-head"><div class="section-label">02 / Education</div><h2>Academic <span class="gold">Journey.</span></h2></div><div class="timeline"><article class="card"><h3>Bachelor of Information and Communication Technology (Honours)</h3><p><strong>University of Vavuniya</strong> · Vavuniya, Sri Lanka</p><p>Second Year · Semester 2 (2.2)</p></article></div></div></section>
+<section id="skills" class="reveal"><div class="wrap"><div class="section-head"><div class="section-label">03 / Capabilities</div><h2>Skills & <span class="gold">Technologies.</span></h2></div><h3 class="gold">Technical Skills</h3><div class="skillgrid"><div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">JavaScript</div><div class="skill">Java</div><div class="skill">C Programming</div><div class="skill">MySQL</div><div class="skill">Database</div><div class="skill">Figma</div><div class="skill">MS Word</div><div class="skill">MS Excel</div><div class="skill">PowerPoint</div></div><h3 class="gold" style="margin-top:35px">Professional Skills</h3><div class="skillgrid"><div class="skill">Communication</div><div class="skill">Teamwork</div><div class="skill">Problem Solving</div><div class="skill">Time Management</div><div class="skill">Leadership</div><div class="skill">Creativity</div><div class="skill">Quick Learning</div><div class="skill">Adaptability</div><div class="skill">Critical Thinking</div><div class="skill">Self Motivation</div></div><p class="small">Languages: English · Tamil · Sinhala</p></div></section>
+<section id="projects" class="reveal"><div class="wrap"><div class="section-head"><div class="section-label">04 / Selected Work</div><h2>Featured <span class="gold">Projects.</span></h2><p class="lead">A selection of academic and personal projects where I practise planning, interface design, development and testing. Some projects were created with AI assistance and reviewed as personal learning work.</p></div><div class="grid">
+<article class="card"><div class="section-label">01 / Academic Tool</div><h3>My Student Portal</h3><p>A personal academic management web application concept for organising subjects and monitoring attendance, including theory and practical hours.</p><div class="tags"><span class="tag">Web Development</span><span class="tag">Academic Tool</span></div><div class="card-links"><a href="https://melodious-chimera-a66364.netlify.app/" target="_blank">Live Preview ↗</a></div></article>
+<article class="card"><div class="section-label">02 / Productivity</div><h3>TaskFlow – Personal Task Manager</h3><p>A task manager with task creation, editing, completion, search, category and priority filters, dashboard statistics and browser storage.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span></div><div class="card-links"><a href="https://resplendent-sawine-e94736.netlify.app/" target="_blank">Live Preview ↗</a><a href="https://github.com/asthak11992-blip/personal-task-manager" target="_blank">GitHub ↗</a></div></article>
+<article class="card"><div class="section-label">03 / Personal Finance</div><h3>Ledgerly – Expense Tracker</h3><p>A personal finance tracker for recording income and expenses, viewing totals and calculating the current balance.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div><div class="card-links"><a href="https://asthak11992-blip.github.io/personal-expense-tracker/" target="_blank">Live Preview ↗</a><a href="https://github.com/asthak11992-blip/personal-expense-tracker" target="_blank">GitHub ↗</a></div></article>
+</div></div></section>
+<section id="experience" class="reveal"><div class="wrap"><div class="section-head"><div class="section-label">05 / Experience</div><h2>Learning by <span class="gold">Building.</span></h2></div><article class="card"><h3>Academic & Personal Project Development</h3><p>Currently focused on university studies and independent project work to strengthen practical knowledge. Through these projects, I practise planning, interface design, implementation, testing, debugging and deployment.</p><p class="small">I have not listed formal employment because I am currently building experience through learning and personal projects.</p></article></div></section>
+<section id="resume" class="reveal"><div class="wrap"><div class="section-head"><div class="section-label">06 / Resume</div><h2>My <span class="gold">Curriculum Vitae.</span></h2><p class="lead">For a detailed overview of my education, technical skills and project experience, view or download my CV.</p></div><div class="actions"><a class="btn primary" href="AYMAN_A_CV.pdf" download>↓ Download CV</a><a class="btn outline" href="AYMAN_A_CV.pdf" target="_blank" rel="noopener">View CV ↗</a></div></div></section>
+<section id="contact" class="reveal"><div class="wrap"><div class="contact-panel"><div class="section-label">07 / Contact</div><h2>Let's Build Something <span class="gold">Together.</span></h2><p class="lead">Open to learning opportunities, collaboration and conversations about technology and development.</p><div class="contact-links"><a href="mailto:asthak11992@gmail.com">Email</a><a href="https://wa.me/94755296286" target="_blank">WhatsApp</a><a href="https://www.linkedin.com/in/asthak-ahamed-01587a40a/" target="_blank">LinkedIn</a><a href="https://github.com/asthak11992-blip" target="_blank">GitHub</a><a href="https://www.instagram.com/asthak_ayman/" target="_blank">Instagram</a><a href="https://www.facebook.com/share/1A49Sn88cd/" target="_blank">Facebook</a></div><p class="small">Vavuniya, Sri Lanka</p></div></div></section>
 </main>
-<footer><div class="wrap">© 2026 AYMAN A. · Designed with purpose.</div></footer>
+<footer>© <span id="year"></span> AYMAN A. · Designed with purpose.</footer>
 <script>
-const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
-menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-const revealEls=document.querySelectorAll('.reveal');
-if('IntersectionObserver' in window){const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');obs.unobserve(e.target)}}),{threshold:.12});revealEls.forEach(el=>obs.observe(el))}else revealEls.forEach(el=>el.classList.add('show'));
-const sections=[...document.querySelectorAll('main section[id]')],links=[...nav.querySelectorAll('a')];
-window.addEventListener('scroll',()=>{let current='home';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-150)current=s.id});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current))},{passive:true});
+document.getElementById("year").textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 </script>
-</body>
-</html>
+</body></html>
