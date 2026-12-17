@@ -1,14 +1,25 @@
 # AYMAN A. — Professional Portfolio
 
-A responsive personal portfolio website built with HTML5, CSS3 and JavaScript.
+A responsive, single-page portfolio website with a premium black-and-gold theme.
 
-## Run locally
-Open `index.html` in a modern browser.
+## Sections
+- Home
+- About
+- Education
+- Skills
+- Projects
+- Experience & Activities
+- Resume (view and download CV)
+- Contact
 
-## Deploy
-Upload the files to a GitHub repository and enable GitHub Pages from `Settings → Pages → Deploy from a branch → main → /(root)`.
+## Deployment with GitHub Pages
+1. Upload `index.html`, `README.md`, and `AYMAN_A_CV.pdf` to the root of the repository.
+2. In GitHub, open **Settings → Pages**.
+3. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+4. Wait for GitHub Pages to publish the website.
 
-## Notes
-- Update project links, contact details and CV section before final submission if anything changes.
-- The Student Portal is described as an AI-assisted personal academic project to accurately reflect the development process.
-- Add an approved CV PDF and a profile photo only after reviewing personal information.
+## CV
+The Resume section links to `AYMAN_A_CV.pdf`. Keep the PDF in the repository root with that exact filename.
+
+## AI assistance
+AI tools were used to assist with drafting and implementation. The portfolio owner should review the content, verify links and understand the submitted work.
