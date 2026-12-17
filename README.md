@@ -1,10 +1,7 @@
-# AYMAN A. — Professional Portfolio (V3)
-A responsive, premium dark portfolio website with gold accents, refined cards, subtle scroll-reveal animations, and CV access.
+# AYMAN A. — Professional Portfolio
+A responsive, single-page portfolio inspired by the supplied black-and-gold reference design.
 
-## Files
-- `index.html` — complete website
-- `profile.jpg` — profile portrait
-- `AYMAN_A_CV.pdf` — CV opened from the Resume section
+## Upload to GitHub Pages
+Upload `index.html`, `profile.jpg`, `AYMAN_A_CV.pdf`, and `README.md` to the root of the `ayman-portfolio` repository. Keep the filenames unchanged, then commit the changes.
 
-## Deploy
-Upload these files to the root of the `ayman-portfolio` GitHub repository and commit the changes. Keep all filenames exactly as shown.
+The website uses the supplied portrait and CV locally. It uses Google Fonts when an internet connection is available; system fallbacks are included.
